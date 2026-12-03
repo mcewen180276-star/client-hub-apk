@@ -1,5 +1,5 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.clienthub.android'; compileSdk 35
- defaultConfig { applicationId 'com.clienthub.android'; minSdk 26; targetSdk 35; versionCode 2; versionName '1.1' }
+ defaultConfig { applicationId 'com.clienthub.android'; minSdk 26; targetSdk 35; versionCode 3; versionName '1.2' }
 }
 dependencies { implementation 'androidx.webkit:webkit:1.12.1'; implementation 'com.google.android.gms:play-services-auth:21.3.0' }
